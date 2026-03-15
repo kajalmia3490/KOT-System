@@ -1,0 +1,169 @@
+/* ===== Modern Card ===== */
+.modern-card {
+  border-radius: 22px;
+  padding: 35px;
+  background: white;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.modern-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+}
+
+.card-header h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.card-header p {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* ===== Form Grid ===== */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  align-items: end;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #475569;
+}
+
+.form-group input,
+.form-group select {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  background: white;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99,102,241,0.15);
+}
+
+/* Password eye */
+.password-group {
+  position: relative;
+}
+
+.password-group span {
+  position: absolute;
+  right: 15px;
+  top: 38px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Button */
+.primary-btn {
+  height: 50px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #7c3aed);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(124,58,237,0.35);
+}
+
+/* ===== Table ===== */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.modern-table th {
+  text-align: left;
+  padding: 14px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #64748b;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.modern-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.modern-table tr {
+  transition: 0.25s;
+}
+
+.modern-table tr:hover {
+  background: #f8fafc;
+}
+
+/* Username */
+.username-cell {
+  font-weight: 500;
+}
+
+/* ===== Role Badge ===== */
+.role-badge {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Role Colors */
+.role-badge.admin {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.role-badge.kitchen {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.role-badge.waiter {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* Role Select */
+.role-select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f9fafb;
+}
+
+.edit-permission, .cancel-permission {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f9fafb;
+}

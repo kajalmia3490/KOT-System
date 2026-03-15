@@ -1,0 +1,89 @@
+/* ===== GLOBAL ===== */
+.admin-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 18px 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+  margin-bottom: 35px;
+  transition: 0.3s ease;
+}
+
+header h4 {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+header span {
+  color: #64748b;
+}
+
+/* Current user badge */
+.current-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.3);
+}
+
+/* ===== SWITCHER ===== */
+.switcher summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 10px 16px;
+  border-radius: 5px;
+  background: #1e293b;
+  width: fit-content;
+  color: white;
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+.kitchen_dash, .waiter_dash {
+  text-decoration: none;
+  color: #1e293b;
+  margin-top: 1rem;
+  padding: 10px 16px;
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+
+.kitchen_dash {
+  margin-right: 1rem;
+}
+
+.kitchen_dash:hover, .waiter_dash:hover {
+  background-color: #1e293b;
+  color: white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .create-user-row {
+    flex-direction: column;
+  }
+
+  .switcher {
+    right: 20px;
+  }
+
+  .admin-container {
+    padding: 20px;
+  }
+}

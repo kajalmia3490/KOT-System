@@ -1,0 +1,15 @@
+/* logout btn */
+.logout-btn {
+  float: right;
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.logout-btn:hover {
+  background: #b02a37;
+}
+
